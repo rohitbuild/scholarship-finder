@@ -1,0 +1,347 @@
+{
+  "countries": {
+    "India": [
+      "Andhra Pradesh",
+      "Arunachal Pradesh",
+      "Assam",
+      "Bihar",
+      "Chhattisgarh",
+      "Goa",
+      "Gujarat",
+      "Haryana",
+      "Himachal Pradesh",
+      "Jharkhand",
+      "Karnataka",
+      "Kerala",
+      "Madhya Pradesh",
+      "Maharashtra",
+      "Manipur",
+      "Meghalaya",
+      "Mizoram",
+      "Nagaland",
+      "Odisha",
+      "Punjab",
+      "Rajasthan",
+      "Sikkim",
+      "Tamil Nadu",
+      "Telangana",
+      "Tripura",
+      "Uttar Pradesh",
+      "Uttarakhand",
+      "West Bengal",
+      "Andaman and Nicobar Islands",
+      "Chandigarh",
+      "Dadra and Nagar Haveli and Daman and Diu",
+      "Delhi",
+      "Jammu and Kashmir",
+      "Ladakh",
+      "Lakshadweep",
+      "Puducherry"
+    ],
+    "United States": [
+      "All",
+      "California",
+      "Texas",
+      "New York",
+      "Florida",
+      "Illinois",
+      "Massachusetts",
+      "Pennsylvania",
+      "Washington",
+      "Georgia",
+      "Ohio",
+      "Michigan",
+      "North Carolina",
+      "Virginia",
+      "New Jersey",
+      "Other State"
+    ],
+    "United Kingdom": [
+      "All",
+      "England",
+      "Scotland",
+      "Wales",
+      "Northern Ireland"
+    ],
+    "Canada": [
+      "All",
+      "Ontario",
+      "British Columbia",
+      "Quebec",
+      "Alberta",
+      "Manitoba",
+      "Saskatchewan",
+      "Nova Scotia",
+      "Other Province"
+    ],
+    "Australia": [
+      "All",
+      "New South Wales",
+      "Victoria",
+      "Queensland",
+      "Western Australia",
+      "South Australia",
+      "Tasmania",
+      "ACT",
+      "Northern Territory"
+    ],
+    "Germany": [
+      "All",
+      "Bavaria",
+      "Berlin",
+      "Baden-Württemberg",
+      "North Rhine-Westphalia",
+      "Hesse",
+      "Saxony",
+      "Other State"
+    ],
+    "Other Country": [
+      "All"
+    ]
+  },
+  "levels": [
+    {
+      "value": "class_1_8",
+      "label": "Class 1–8 (Primary / Middle)"
+    },
+    {
+      "value": "class_9_10",
+      "label": "Class 9–10 (Pre-Matric)"
+    },
+    {
+      "value": "class_11_12",
+      "label": "Class 11–12 (Higher Secondary)"
+    },
+    {
+      "value": "diploma_iti",
+      "label": "Diploma / ITI / Polytechnic"
+    },
+    {
+      "value": "ug",
+      "label": "Undergraduate (BA / BSc / BCom / BTech / MBBS)"
+    },
+    {
+      "value": "pg",
+      "label": "Postgraduate (MA / MSc / MCom / MTech / MBA)"
+    },
+    {
+      "value": "phd",
+      "label": "PhD / Research Fellowship"
+    },
+    {
+      "value": "postdoc",
+      "label": "Post-Doctoral"
+    }
+  ],
+  "streams": [
+    {
+      "value": "Any",
+      "label": "Any Stream"
+    },
+    {
+      "value": "General",
+      "label": "General / All Subjects"
+    },
+    {
+      "value": "Engineering",
+      "label": "Engineering & Technology / CS"
+    },
+    {
+      "value": "Medical",
+      "label": "Medical / MBBS / Dentistry / Nursing"
+    },
+    {
+      "value": "Science",
+      "label": "Pure & Applied Sciences"
+    },
+    {
+      "value": "Commerce",
+      "label": "Commerce / Finance / Accounting"
+    },
+    {
+      "value": "Arts",
+      "label": "Arts / Humanities / Social Sciences"
+    },
+    {
+      "value": "Law",
+      "label": "Law / Legal Studies"
+    },
+    {
+      "value": "Management",
+      "label": "Management / MBA"
+    },
+    {
+      "value": "Agriculture",
+      "label": "Agriculture & Allied Sciences"
+    },
+    {
+      "value": "Education",
+      "label": "Education / B.Ed"
+    },
+    {
+      "value": "Design",
+      "label": "Design / Architecture / Fine Arts"
+    },
+    {
+      "value": "Sports",
+      "label": "Sports & Athletics"
+    }
+  ],
+  "categories": [
+    {
+      "value": "General",
+      "label": "General / Unreserved"
+    },
+    {
+      "value": "OBC",
+      "label": "OBC (Other Backward Class)"
+    },
+    {
+      "value": "SC",
+      "label": "SC (Scheduled Caste)"
+    },
+    {
+      "value": "ST",
+      "label": "ST (Scheduled Tribe)"
+    },
+    {
+      "value": "EWS",
+      "label": "EWS / EBC (Economically Weaker)"
+    },
+    {
+      "value": "Minority",
+      "label": "Minority Community"
+    },
+    {
+      "value": "DNT",
+      "label": "DNT / NT / VJNT / SBC"
+    }
+  ],
+  "minority_groups": [
+    "Muslim",
+    "Christian",
+    "Sikh",
+    "Buddhist",
+    "Jain",
+    "Parsi"
+  ],
+  "genders": [
+    "All",
+    "Female",
+    "Male",
+    "Transgender / Non-Binary"
+  ],
+  "currencies": [
+    "INR",
+    "USD",
+    "GBP",
+    "CAD",
+    "EUR",
+    "AUD"
+  ],
+  "boards": [
+    "CBSE",
+    "ICSE",
+    "State Board",
+    "IB / Cambridge",
+    "NIOS / Open School",
+    "Other"
+  ],
+  "institution_types": [
+    {
+      "value": "govt",
+      "label": "Government School / College"
+    },
+    {
+      "value": "aided",
+      "label": "Government-Aided"
+    },
+    {
+      "value": "private",
+      "label": "Private Recognized"
+    },
+    {
+      "value": "premier",
+      "label": "Premier (IIT / NIT / IIM / AIIMS / NLU / Top NIRF)"
+    }
+  ],
+  "residence_areas": [
+    {
+      "value": "rural",
+      "label": "Rural / Village"
+    },
+    {
+      "value": "semi_urban",
+      "label": "Semi-Urban / Town"
+    },
+    {
+      "value": "urban",
+      "label": "Urban / City"
+    }
+  ],
+  "study_years": [
+    "School Student",
+    "1st Year",
+    "2nd Year",
+    "3rd Year",
+    "4th Year / Final",
+    "Completed / Gap Year"
+  ],
+  "parent_occupations": [
+    "Salaried (Private)",
+    "Salaried (Government)",
+    "Farmer / Agriculture",
+    "Self-Employed / Small Business",
+    "Daily Wage / Informal Sector",
+    "Pensioner / Retired",
+    "Homemaker / Unemployed",
+    "Other / Prefer not to say"
+  ],
+  "exams": [
+    "None",
+    "JEE Main / Advanced",
+    "NEET UG / PG",
+    "CUET",
+    "GATE",
+    "CAT",
+    "CLAT",
+    "State CET",
+    "NMMS / NTSE",
+    "CSIR / UGC NET",
+    "IELTS / TOEFL / GRE"
+  ],
+  "special_tags": [
+    {
+      "value": "first_gen",
+      "label": "First-generation learner"
+    },
+    {
+      "value": "govt_school",
+      "label": "Government school student"
+    },
+    {
+      "value": "rural",
+      "label": "Rural area background"
+    },
+    {
+      "value": "pwd",
+      "label": "Differently-abled / PwD (>=40%)"
+    },
+    {
+      "value": "single_parent",
+      "label": "Single parent household"
+    },
+    {
+      "value": "orphan",
+      "label": "Orphan / ward of martyr"
+    },
+    {
+      "value": "sports",
+      "label": "State / National athlete"
+    },
+    {
+      "value": "premier_institute",
+      "label": "Top institute (IIT/NIT/IIM/AIIMS/NIRF)"
+    }
+  ]
+}
