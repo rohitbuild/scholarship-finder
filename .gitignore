@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Environment & Secrets
+.env
+.env.local
+
+# Runtime SQLite database
+backend/data/*.db
+backend/data/*.db-wal
+backend/data/*.db-shm
+
+# Generated archives & OS junk
+*.zip
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/

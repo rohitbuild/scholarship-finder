@@ -1,0 +1,6 @@
+# Scholarship Finder runs with ZERO external Python dependencies!
+# It uses only the Python standard library (http.server, sqlite3, urllib, hashlib, json).
+# Python 3.10+ recommended.
+#
+# Optional: Add Google Search API credentials in `.env` (copy from `.env.example`)
+# to fetch live Google Programmable Search results directly inside the app.
