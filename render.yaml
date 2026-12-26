@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: scholarship-finder
+    runtime: python
+    buildCommand: ""
+    startCommand: HOST=0.0.0.0 python app.py
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.12.0"
+      - key: ALLOW_PUBLIC_WEB_FALLBACK
+        value: "true"
+      - key: GOOGLE_API_KEY
+        sync: false
+      - key: GOOGLE_CSE_ID
+        sync: false
+      - key: SERPAPI_KEY
+        sync: false
