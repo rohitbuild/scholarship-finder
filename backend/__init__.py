@@ -1,0 +1,1 @@
+"""Scholarship Finder backend package."""
