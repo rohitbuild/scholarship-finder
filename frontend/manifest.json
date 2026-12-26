@@ -1,0 +1,16 @@
+{
+  "name": "Scholarship Finder",
+  "short_name": "Scholarships",
+  "description": "Unified Central, State, Private, Corporate, NGO & International scholarship eligibility portal with verified deadlines.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F8FAFC",
+  "theme_color": "#1E3A8A",
+  "icons": [
+    {
+      "src": "assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Scholarship Finder — Central, State, Private &amp; International Scholarships (2026–27)</title>
+  <meta name="description" content="Check scholarship eligibility across Indian Central Government (NSP), all 36 State &amp; UT portals, Private/Corporate/NGO CSR schemes, and international fellowships with verified 2026–27 official last dates." />
+  <meta name="keywords" content="scholarship finder, NSP scholarship, Indian scholarships 2026, state scholarship portal, MahaDBT, UP scholarship, SSP Karnataka, private scholarships India, eligibility checker, post matric scholarship" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#1E3A8A" />
+  <meta property="og:title" content="Scholarship Finder — Check Eligibility &amp; Official Last Dates" />
+  <meta property="og:description" content="Match your profile to 105+ Central, State, Private &amp; Global scholarships and 58 official government portals with live web search." />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Scholarship Finder (2026–27)" />
+  <meta name="twitter:description" content="Central, State, Private/NGO &amp; International scholarship eligibility checker and deadline tracker." />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Scholarship Finder",
+    "applicationCategory": "EducationalApplication",
+    "operatingSystem": "Web",
+    "description": "Free scholarship eligibility matching portal covering Central Government, State Government (36 States/UTs), Private CSR, NGO, and International scholarships with verified application deadlines.",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "INR" }
+  }
+  </script>
+</head>
+<body>
+  <div class="sys-bar">
+    <div class="container sys-bar-inner">
+      <div class="sys-bar-left">
+        <span class="sys-tag">2026–27 CYCLE</span>
+        <span class="hide-sm">Verified Central, State (36 States/UTs), Private &amp; International Directory</span>
+      </div>
+      <div class="sys-bar-right">
+        <span class="sys-dot"></span>
+        <span>Official Deadlines Updated Dec 2026</span>
+      </div>
+    </div>
+  </div>
+
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="brand" data-nav="home" aria-label="Scholarship Finder Home">
+        <img src="assets/favicon.svg" alt="Scholarship Finder" width="30" height="30" />
+        <span class="brand-name">Scholarship<span>Finder</span></span>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Primary navigation">
+        <a href="#home" class="nav-link active" data-nav="home">Eligibility</a>
+        <a href="#browse" class="nav-link" data-nav="browse">Directory</a>
+        <a href="#deadlines" class="nav-link" data-nav="deadlines">Deadlines</a>
+        <a href="#portals" class="nav-link" data-nav="portals">Portals</a>
+        <a href="#discover" class="nav-link" data-nav="discover">Web Search</a>
+        <a href="#history" class="nav-link" data-nav="history">History</a>
+        <a href="#saved" class="nav-link" data-nav="saved">
+          Saved <span class="nav-count" id="saved-count" hidden>0</span>
+        </a>
+        <a href="#dashboard" class="nav-link" data-nav="dashboard">Analytics</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="cmd-trigger hide-md" id="btn-cmd-open" type="button" title="Quick search (Ctrl+K)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+          <span>Quick search…</span>
+          <kbd>Ctrl K</kbd>
+        </button>
+        <button class="btn btn-secondary btn-sm hide-sm" id="btn-submit-open" type="button">+ Submit</button>
+        <button class="icon-btn" id="btn-theme-toggle" type="button" title="Switch theme" aria-label="Switch theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <button class="btn btn-primary btn-sm" id="btn-auth-open" type="button">Sign in</button>
+        <button class="icon-btn mobile-menu-btn" id="btn-mobile-menu" type="button" aria-label="Menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="app-main" class="main-content">
+    <div class="container loading-shell">
+      <div class="spinner"></div>
+      <p>Initializing Scholarship Finder…</p>
+    </div>
+  </main>
+
+  <!-- Sticky Compare Tray -->
+  <div id="compare-tray" class="compare-tray" hidden></div>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand-col">
+        <div class="footer-brand">
+          <img src="assets/favicon.svg" alt="" width="24" height="24" />
+          <strong>ScholarshipFinder</strong>
+        </div>
+        <p class="footer-copy">
+          Unified eligibility checker and official portal directory for Central Government, State/UT, Private CSR, NGO, and International scholarships. Always submit applications directly on verified official websites — never pay agents for free government schemes.
+        </p>
+      </div>
+      <div>
+        <h4>Platform</h4>
+        <ul>
+          <li><a href="#home" data-nav="home">Eligibility Assessment</a></li>
+          <li><a href="#browse" data-nav="browse">Scholarship Directory</a></li>
+          <li><a href="#deadlines" data-nav="deadlines">Deadline Timeline (.ics)</a></li>
+          <li><a href="#portals" data-nav="portals">Official Portals (58)</a></li>
+          <li><a href="#discover" data-nav="discover">Google &amp; Web Search</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Account &amp; Data</h4>
+        <ul>
+          <li><a href="#history" data-nav="history">My Search History</a></li>
+          <li><a href="#saved" data-nav="saved">Saved, Profiles &amp; Doc Vault</a></li>
+          <li><a href="#dashboard" data-nav="dashboard">Database &amp; Analytics</a></li>
+          <li><a href="https://scholarships.gov.in" target="_blank" rel="noopener noreferrer">National Scholarship Portal ↗</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 ScholarshipFinder · Open-source MIT License</span>
+      <span>Verify final eligibility &amp; deadlines on the official provider portal before applying.</span>
+    </div>
+  </footer>
+
+  <div id="modal-root" class="modal-backdrop" hidden></div>
+  <div id="toast-root" class="toast-stack" aria-live="polite"></div>
+
+  <script src="js/api.js"></script>
+  <script src="js/state.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/fx3d.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
